@@ -1,0 +1,218 @@
+/* ==========================================================================
+   Folha de Impressão / Salvar como PDF (Formato A4)
+   ========================================================================== */
+
+@page {
+  size: A4;
+  margin: 14mm 15mm;
+}
+
+@media print {
+  * {
+    -webkit-print-color-adjust: exact !important;
+    print-color-adjust: exact !important;
+  }
+
+  body {
+    background: #ffffff !important;
+    color: #111827 !important;
+    font-size: 11pt !important;
+  }
+
+  #app-shell,
+  #modal-root,
+  #toast-root {
+    display: none !important;
+  }
+
+  #print-area {
+    display: block !important;
+  }
+
+  .print-doc {
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+    color: #111827;
+  }
+
+  .print-doc h1,
+  .print-doc h2,
+  .print-doc h3 {
+    letter-spacing: 0 !important;
+  }
+
+  .print-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 16px;
+    padding-bottom: 12px;
+    border-bottom: 2px solid #0f766e;
+    margin-bottom: 16px;
+  }
+
+  .print-brand {
+    font-size: 9.5pt;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    color: #0f766e;
+    margin-bottom: 4px;
+  }
+
+  .print-title {
+    font-size: 16pt;
+    font-weight: 800;
+    margin: 0;
+    color: #0f172a;
+  }
+
+  .print-meta {
+    text-align: right;
+    font-size: 9.5pt;
+    line-height: 1.45;
+    color: #334155;
+  }
+
+  .print-section {
+    margin-bottom: 16px;
+    page-break-inside: avoid;
+  }
+
+  .print-section h2 {
+    font-size: 11.5pt;
+    font-weight: 700;
+    color: #0f766e;
+    border-bottom: 1px solid #cbd5e1;
+    padding-bottom: 4px;
+    margin: 0 0 10px;
+  }
+
+  .print-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 6px 16px;
+    font-size: 10pt;
+    background: #f8fafc;
+    border: 1px solid #e2e8f0;
+    border-radius: 6px;
+    padding: 10px 12px;
+  }
+
+  .print-eva-strip {
+    display: grid;
+    grid-template-columns: 1fr 1.4fr;
+    gap: 12px;
+    padding: 10px 12px;
+    background: #f8fafc;
+    border: 1px solid #e2e8f0;
+    border-radius: 6px;
+    margin-bottom: 12px;
+  }
+
+  .print-eva-strip__label {
+    display: block;
+    font-size: 8.5pt;
+    text-transform: uppercase;
+    color: #64748b;
+    font-weight: 700;
+    margin-bottom: 4px;
+  }
+
+  .print-eva-strip__val {
+    font-size: 13pt;
+  }
+
+  .print-kpi-row {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 10px;
+  }
+
+  .print-kpi {
+    border: 1px solid #cbd5e1;
+    border-radius: 6px;
+    padding: 8px 10px;
+    text-align: center;
+    background: #f8fafc;
+  }
+
+  .print-kpi span {
+    display: block;
+    font-size: 8.5pt;
+    color: #475569;
+    margin-bottom: 3px;
+  }
+
+  .print-kpi strong {
+    font-size: 13pt;
+    color: #0f172a;
+  }
+
+  .print-field {
+    margin-bottom: 11px;
+  }
+
+  .print-field h3 {
+    font-size: 9.5pt;
+    font-weight: 700;
+    color: #334155;
+    margin: 0 0 5px;
+  }
+
+  .print-badges {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 5px;
+  }
+
+  .print-badge {
+    display: inline-block;
+    padding: 3px 9px;
+    border-radius: 999px;
+    background: #f0fdfa;
+    border: 1px solid #99f6e4;
+    color: #115e59;
+    font-size: 9pt;
+    font-weight: 600;
+  }
+
+  .print-paragraph {
+    margin: 0;
+    font-size: 10pt;
+    line-height: 1.5;
+    color: #1e293b;
+    background: #f8fafc;
+    border: 1px solid #e2e8f0;
+    border-radius: 6px;
+    padding: 9px 11px;
+  }
+
+  .print-muted {
+    font-size: 9.5pt;
+    color: #64748b;
+  }
+
+  .print-signature {
+    margin-top: 38px;
+    width: 280px;
+    margin-left: auto;
+    margin-right: auto;
+    text-align: center;
+    page-break-inside: avoid;
+  }
+
+  .print-signature__line {
+    border-top: 1px solid #334155;
+    margin-bottom: 6px;
+  }
+
+  .print-signature__name {
+    font-weight: 700;
+    font-size: 10.5pt;
+  }
+
+  .print-signature__reg {
+    font-size: 9.5pt;
+    color: #475569;
+  }
+}
