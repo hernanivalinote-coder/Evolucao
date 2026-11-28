@@ -32,18 +32,18 @@ test('getEvaDescriptor classifica corretamente a escala EVA de 0 a 10', () => {
 test('generateAssessmentText monta síntese clínica legível a partir dos ícones', () => {
   const text = generateAssessmentText({
     specialty: ['coluna', 'ortopedia'],
-    bodyRegions: ['lombar', 'quadril_d'],
+    bodyRegions: ['mama', 'abdomen', 'lombar'],
     evaInitial: 7,
     symptoms: ['dor', 'rigidez'],
-    objectives: ['analgesia', 'fortalecimento'],
+    objectives: ['melhora_cicatriz', 'funcionalidade_abdominal'],
     notes: 'Piora ao sentar.',
   });
 
   assert.match(text, /Coluna e Ortopedia/);
-  assert.match(text, /Lombar e Quadril Dir\./);
+  assert.match(text, /Mama, Abdômen e Lombar/);
   assert.match(text, /7\/10 \(Dor intensa\)/);
   assert.match(text, /Dor e Rigidez/);
-  assert.match(text, /Analgesia e Fortalecimento/);
+  assert.match(text, /Melhora da cicatriz e Melhora da funcionalidade abdominal/);
   assert.match(text, /Piora ao sentar\./);
 });
 

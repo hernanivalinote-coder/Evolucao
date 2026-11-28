@@ -6,6 +6,8 @@ import { escapeHtml } from '../clinical-text.js';
 
 const FRONT_HOTSPOTS = [
   { id: 'cervical', cx: 80, cy: 52, r: 10, title: 'Cervical' },
+  { id: 'mama', cx: 80, cy: 86, r: 12, title: 'Mama' },
+  { id: 'abdomen', cx: 80, cy: 122, r: 13, title: 'Abdômen' },
   { id: 'ombro_d', cx: 48, cy: 72, r: 12, title: 'Ombro Direito' },
   { id: 'ombro_e', cx: 112, cy: 72, r: 12, title: 'Ombro Esquerdo' },
   { id: 'cotovelo_d', cx: 36, cy: 112, r: 10, title: 'Cotovelo Direito' },
